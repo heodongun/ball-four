@@ -1,0 +1,7 @@
+.ball {
+  position: absolute;
+  border-radius: 50%;
+  transition: none;
+  pointer-events: none;
+  z-index: 10;
+}

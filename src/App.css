@@ -1,0 +1,40 @@
+.App {
+  width: 100%;
+  min-height: 100vh;
+  background: #000;
+}
+
+.header {
+  text-align: center;
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.9);
+  border-bottom: 2px solid #0ff;
+  box-shadow: 0 0 20px #0ff;
+}
+
+.title {
+  color: #0ff;
+  font-size: 48px;
+  font-weight: bold;
+  margin: 0;
+  text-shadow: 0 0 10px #0ff, 0 0 20px #0ff, 0 0 30px #0ff;
+  letter-spacing: 4px;
+  animation: titleGlow 2s ease-in-out infinite alternate;
+}
+
+@keyframes titleGlow {
+  from {
+    text-shadow: 0 0 10px #0ff, 0 0 20px #0ff, 0 0 30px #0ff;
+  }
+  to {
+    text-shadow: 0 0 20px #0ff, 0 0 30px #0ff, 0 0 40px #0ff, 0 0 50px #0ff;
+  }
+}
+
+.subtitle {
+  color: #fff;
+  font-size: 16px;
+  margin: 10px 0 0 0;
+  text-shadow: 0 0 5px #0ff;
+  letter-spacing: 2px;
+}
